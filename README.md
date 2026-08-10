@@ -1,7 +1,7 @@
 # 🌐 Cheghad Website (چقد)
 
 <p align="center">
-  <img src="https://github.com/mmdparsa-dev/Cheghad-Website/raw/refs/heads/main/assets/Logo-Cheghad.svg" width="100" alt="Cheghad Logo" />
+  <img src="https://github.com/mmdparsa-dev/Cheghad-Website/raw/refs/heads/main/assets/Logo-Cheghad.svg" width="100" alt="Cheghad Logo" style="border-radius: 9px" />
   <br>
   <b>Official landing page for Cheghad Android Application</b>
   <br>
@@ -18,7 +18,7 @@
 
 ## ⚡ About The Website
 
-This is the official landing age for **[Cheghad](https://github.com/mmdparsa-dev/Cheghad)** — a fast, lightweight, and open-source Android app for checking real-time currency, gold, and coin prices.
+This is the official landing page for **[Cheghad](https://github.com/mmdparsa-dev/Cheghad)** — a fast, lightweight, and open-source Android app for checking real-time currency, gold, and coin prices.
 
 Keeping true to the philosophy of the mobile application, this landing page is built to be **ultra-fast, zero-bloat, and completely JavaScript-free**.
 
