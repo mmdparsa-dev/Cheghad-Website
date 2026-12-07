@@ -1238,12 +1238,12 @@ video {
     }
 }
 
-@media (min-width:1440px) {
-    #GetCafebazzar {
+@media (max-width:1440px) {
+    .GetIt {
         padding: 0px;
     }
 }
 
-#GetCafebazzar {
+.GetIt {
     padding: 20px;
 }
