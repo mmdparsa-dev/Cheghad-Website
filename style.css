@@ -17,7 +17,7 @@ html {
     -moz-tab-size: 4;
     -o-tab-size: 4;
     tab-size: 4;
-    font-family: Vazir, system-ui, -apple-system, sans-serif;
+    font-family: 'GoogleSansVazirmatnRounded', system-ui, -apple-system, sans-serif;
     font-feature-settings: normal;
     font-variation-settings: normal;
     -webkit-tap-highlight-color: transparent
@@ -26,7 +26,7 @@ html {
 body {
     margin: 0;
     line-height: inherit;
-    font-family: 'Vazir', system-ui, -apple-system, sans-serif
+    font-family: 'GoogleSansVazirmatnRounded', system-ui, -apple-system, sans-serif
 }
 
 hr {
@@ -1236,4 +1236,14 @@ video {
     .lg\:gap-8 {
         gap: 2rem
     }
+}
+
+@media (min-width:1440px) {
+    #GetCafebazzar {
+        padding: 0px;
+    }
+}
+
+#GetCafebazzar {
+    padding: 20px;
 }
