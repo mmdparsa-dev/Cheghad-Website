@@ -1,0 +1,71 @@
+@font-face {
+  font-family: 'GoogleSansVazirmatnRounded';
+  src: url('GoogleSansVazirmatnRounded-Thin.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GoogleSansVazirmatnRounded';
+  src: url('GoogleSansVazirmatnRounded-ExtraLight.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GoogleSansVazirmatnRounded';
+  src: url('GoogleSansVazirmatnRounded-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GoogleSansVazirmatnRounded';
+  src: url('GoogleSansVazirmatnRounded-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GoogleSansVazirmatnRounded';
+  src: url('GoogleSansVazirmatnRounded-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GoogleSansVazirmatnRounded';
+  src: url('GoogleSansVazirmatnRounded-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GoogleSansVazirmatnRounded';
+  src: url('GoogleSansVazirmatnRounded-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GoogleSansVazirmatnRounded';
+  src: url('GoogleSansVazirmatnRounded-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GoogleSansVazirmatnRounded';
+  src: url('GoogleSansVazirmatnRounded-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
