@@ -4,8 +4,8 @@
 </p>
 
 <p align="center">
-  <a href="https://cheghad.ir">
-    <img src="https://img.shields.io/badge/Website-cheghad.ir-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  <a href="https://cheghadapp.ir">
+    <img src="https://img.shields.io/badge/Website-cheghadapp.ir-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
   </a>
   <img src="https://img.shields.io/badge/HTML5_%26_Tailwind-100%25-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="HTML5 & Tailwind" />
   <img src="https://img.shields.io/badge/JavaScript-0%25-1E293B?style=for-the-badge" alt="No JS" />
