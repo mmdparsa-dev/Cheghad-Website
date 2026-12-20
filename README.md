@@ -41,7 +41,16 @@ Keeping true to the philosophy of the mobile application, this landing page is b
 
 Since there are no build tools or heavy Node dependencies required to view the site, simply clone the repository and open `index.html`:
 
+- **Using [Gitoxide](https://github.com/gitoxidelabs/gitoxide) (Recommended)**
 ```bash
-git clone https://github.com/mmdparsa-dev/Cheghad-Website.git
+gix clone https://github.com/mmdparsa-dev/Cheghad.git
 cd Cheghad-Website
 start index.html
+```
+
+- **Using git**
+```bash
+git clone https://github.com/mmdparsa-dev/Cheghad.git
+cd Cheghad-Website
+start index.html
+```
